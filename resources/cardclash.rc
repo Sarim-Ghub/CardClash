@@ -1,0 +1,4 @@
+// cardclash.rc
+// Windows resource file: gives CardClash.exe its icon in Explorer, on the
+// desktop shortcut and in the taskbar.
+IDI_ICON1 ICON "icons/cardclash.ico"

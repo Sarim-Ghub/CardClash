@@ -1,0 +1,22 @@
+# Build folders
+build/
+build-*/
+cmake-build-*/
+
+# Packaged game (shared separately, not stored in git)
+*.zip
+CardClash_Portable/
+
+# Extra screenshot folders made while testing on Windows
+screenshots/windows/
+screenshots/windows_check/
+
+# Editor / IDE files
+*.user
+CMakeLists.txt.user*
+.vs/
+.vscode/
+.idea/
+
+# Saved match history and logs
+*.log
